@@ -6,6 +6,15 @@ A super simple FastAPI application that allows students to view and sign up for 
 
 - View all available extracurricular activities
 - Sign up for activities
+- Teacher login and protected registration management
+
+## Admin Mode
+
+Teacher credentials are configured in `teachers.json`. The default development
+login is `admin` / `changeme`; change this credential before deployment.
+
+When logged in, a teacher can register or unregister students. Students can
+view activities and participants without logging in.
 
 ## Getting Started
 
